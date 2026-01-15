@@ -1,0 +1,82 @@
+{
+	"name" : "Overlord Director",
+	"description" : "Freecam director with crosshair spawning for AI units (host-driven).",
+	"author" : "YALOKGAR",
+	"version" : "1.0.0",
+	"blt_version" : 2,
+	"hooks" : [
+		{ "hook_id" : "lib/entry", "script_path" : "lua/overlord_director.lua" }
+	],
+	"keybinds" : [
+		{
+			"keybind_id" : "overlord_toggle_freecam",
+			"script_path" : "lua/keybind_toggle_freecam.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"show_in_menu" : true,
+			"name" : "Overlord Director: Toggle Freecam",
+			"description" : "Enable or disable freecam.",
+			"localized" : false
+		},
+		{
+			"keybind_id" : "overlord_spawn_unit",
+			"script_path" : "lua/keybind_spawn_unit.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"show_in_menu" : true,
+			"name" : "Overlord Director: Spawn Unit",
+			"description" : "Spawn current unit at crosshair.",
+			"localized" : false
+		},
+		{
+			"keybind_id" : "overlord_next_unit",
+			"script_path" : "lua/keybind_next_unit.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"show_in_menu" : true,
+			"name" : "Overlord Director: Next Unit",
+			"description" : "Select next unit in current category.",
+			"localized" : false
+		},
+		{
+			"keybind_id" : "overlord_prev_unit",
+			"script_path" : "lua/keybind_prev_unit.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"show_in_menu" : true,
+			"name" : "Overlord Director: Previous Unit",
+			"description" : "Select previous unit in current category.",
+			"localized" : false
+		},
+		{
+			"keybind_id" : "overlord_cycle_category",
+			"script_path" : "lua/keybind_cycle_category.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"show_in_menu" : true,
+			"name" : "Overlord Director: Cycle Category",
+			"description" : "Cycle unit category.",
+			"localized" : false
+		},
+		{
+			"keybind_id" : "overlord_order_move",
+			"script_path" : "lua/keybind_order_move.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"show_in_menu" : true,
+			"name" : "Overlord Director: Order Move",
+			"description" : "Order controlled units to move to crosshair.",
+			"localized" : false
+		},
+		{
+			"keybind_id" : "overlord_select_unit",
+			"script_path" : "lua/keybind_select_unit.lua",
+			"run_in_menu" : false,
+			"run_in_game" : true,
+			"show_in_menu" : true,
+			"name" : "Overlord Director: Select Unit",
+			"description" : "Select a spawned unit under crosshair.",
+			"localized" : false
+		}
+	]
+}
